@@ -12,6 +12,8 @@ Overstrike is the same for every supported game, so you only need to download it
 
 Extract it anywhere you'd like and run **'Overstrike.exe'**.
 
+If you'd like to build it yourself, or make some changes to the code, see [[Building|Building]].
+
 # Launching
 
 On first launch, it detects supported games in their usual installation locations, and suggests to create a profile for each. You can add more manually, and then switch between these profiles on the fly, and have as many profiles as you'd like.
