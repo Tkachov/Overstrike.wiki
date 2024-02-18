@@ -1,2 +1,3 @@
 - [[Quickstart|Quickstart]]
 - [[Building|Building]]
+- [[Code Style & Commit Guidelines|Code Style & Commit Guidelines]]
