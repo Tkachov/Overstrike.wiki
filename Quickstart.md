@@ -12,7 +12,8 @@ Overstrike is the same for every supported game, so you only need to download it
 
 Extract it anywhere you'd like and run **'Overstrike.exe'**.
 
-If you'd like to build it yourself, or make some changes to the code, see [[Building|Building]].
+If you'd like to build it yourself, or make some changes to the code, see [[Building|Building]].  
+If you'd like to contribute, please also see [[Code Style & Commit Guidelines|Code Style & Commit Guidelines]].
 
 # Launching
 
