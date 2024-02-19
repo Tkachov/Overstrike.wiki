@@ -7,8 +7,7 @@ Supported games:
 - Marvel's Spider-Man: Miles Morales
 - Ratchet & Clank: Rift Apart
 
-Created by DemonRed.
-[Nexus Mods page.](https://www.nexusmods.com/ratchetandclankriftapart/mods/37)
+Created by DemonRed. [Nexus Mods page.](https://www.nexusmods.com/ratchetandclankriftapart/mods/37)
 
 # Installation
 
@@ -17,7 +16,7 @@ On Linux, you can try using Proton to run it, but it's not guaranteed to work.
 
 To run, it needs x64 version of [.NET 7.0 Desktop Runtime](https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/runtime-desktop-7.0.10-windows-x64-installer?cid=getdotnetcore) installed.
 
-Extract it anywhere you'd like and run **'Overstrike.exe'**.
+Extract it anywhere you'd like and run **'LocalizationTool.exe'**.
 
 If you'd like to build it yourself, or make some changes to the code, see Overstrike's [[Building|Building]].  
 If you'd like to contribute, please also see Overstrike's [[Code Style & Commit Guidelines|Code Style & Commit Guidelines]].
