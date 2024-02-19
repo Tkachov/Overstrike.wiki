@@ -7,7 +7,7 @@ Supported games:
 - Marvel's Spider-Man: Miles Morales
 - Ratchet & Clank: Rift Apart
 
-Created by DemonRed. [Nexus Mods page.](https://www.nexusmods.com/ratchetandclankriftapart/mods/37)
+Created by [DemonRed](https://github.com/demonred8). [Nexus Mods page.](https://www.nexusmods.com/ratchetandclankriftapart/mods/37)
 
 # Installation
 
