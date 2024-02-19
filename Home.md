@@ -4,4 +4,4 @@
 - [[Code Style & Commit Guidelines|Code Style & Commit Guidelines]]
 
 **Localization Tool**
-- [[Localization Tool: Quickstart|Quickstart]]
+- [[Quickstart|Localization Tool: Quickstart]]
